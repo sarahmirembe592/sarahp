@@ -1,0 +1,94 @@
+body {
+  background-color: beige;
+}
+.container {
+  width: 100%;
+  /* height: 900px; */
+  gap: 10px;
+  display: flex;
+}
+.sidebar {
+  flex-direction: column;
+  /* text-align: center; */
+  border-right: 1px solid black;
+  display: flex;
+}
+.sidebar a {
+  display: block;
+  color: black;
+  border-radius: 5px;
+  background-color: lightgray;
+  padding: 15px;
+  border: 1px solid black;
+  margin-bottom: 10px;
+  text-decoration: none;
+}
+
+.input-section {
+  display: flex;
+  flex-direction: column;
+  flex: 3;
+}
+/* input-container { .
+    display: flex;
+    background-color:blanchedalmond;
+   gap: 20px;
+} */
+.content {
+  flex: 3;
+  border: 1px solid black;
+  padding: 20px;
+  border-radius: 20px;
+  margin: 20px;
+}
+.input-container {
+  display: flex;
+  column-gap: 20px;
+  /* border-radius: 20px; */
+}
+h1 {
+  text-align: center;
+}
+input,
+select {
+  height: 70px;
+  border-radius: 15px;
+  background-color: lightgray;
+  border: 1px solid black;
+  width: 100%;
+}
+.photo{
+    width: 70px;
+    height: 70px;
+    background-color: grey;
+    border-radius: 50%;
+}
+.profile-section {
+  display: flex;
+  padding: 10px;
+  align-items: center;
+  gap: 12px;
+}
+/* .role{
+    margin-left: 40px;
+} */
+.tree {
+  background-color: blue;
+  color: aliceblue;
+  padding: 5px;
+  border: 1px solid black;
+  height: 40px;
+  font-size: 20px;
+  width: 100px;
+}
+.pen {
+  width: 100px;
+  height: 40px;
+  color: white;
+  font-size: 20px;
+  background-color: lightgray;
+}
+.final {
+  display: flex;
+  justify-content: space-between;
+}

@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>sales-reg</title>
+    <link rel="stylesheet" href="sales-reg.css" />
+  </head> 
+
+  <body>
+    <div class="container">
+      <!-- Sidebar -->
+      <div class="sidebar">
+        <div class="profile-section">
+          <div class="photo"></div>
+            <div class="role">
+              <p>Your full Name</p>
+              <p>Manager</p>
+            </div>
+          </div>
+
+        <div>
+          <a href="dashboard.html">Dashboard</a>
+        </div>
+
+        <div>
+          <a href="">Sales Management</a>
+        </div>
+
+        <div>
+          <a href="">Supplier Management</a>
+        </div>
+
+        <div>
+          <a href="">Stock Management</a>
+        </div>
+
+        <div>
+          <a href="">Transport Management</a>
+        </div>
+      </div>
+
+      <!-- Content -->
+      <div class="content">
+        <form>
+          <section>
+            <h1>Sales Registration</h1>
+
+            <div class="input-container">
+              <div class="input-section">
+                <label>Sales Date</label>
+                <input type="date" />
+              </div>
+
+              <div class="input-section">
+                <label>Sales Person</label>
+                <select>
+                  <option>Select a representative</option>
+                  <option>Sharon Nalumansi</option>
+                  <option>John K</option>
+                </select>
+              </div>
+            </div>
+          </section>
+
+          <section>
+            <h1>Customer Details</h1>
+
+            <div class="input-container">
+              <div class="input-section">
+                <label>Name</label>
+                <input type="text" placeholder="Enter full name" />
+              </div>
+
+              <div class="input-section">
+                <label>Phone number</label>
+                <input type="tel" placeholder="Enter phone number" />
+              </div>
+            </div>
+          </section>
+
+          <section>
+            <div class="input-container">
+              <div class="input-section">
+                <label>Email</label>
+                <input type="email" placeholder="Enter email" />
+              </div>
+
+              <div class="input-section">
+                <label>Type</label>
+                <select>
+                  <option>Select customer Type</option>
+                  <option>Wholesale</option>
+                  <option>Retail</option>
+                </select>
+              </div>
+            </div>
+          </section>
+
+          <section>
+            <h1>Items</h1>
+
+            <div class="input-container">
+              <div class="input-section">
+                <label>PDT ID</label>
+                <input type="text" placeholder="PDT ID" />
+              </div>
+
+              <div class="input-section">
+                <label>Quantity</label>
+                <input type="number" />
+              </div>
+
+              <div class="input-section">
+                <label>Unit Price</label>
+                <input type="number" />
+              </div>
+            </div>
+          </section>
+
+          <section>
+            <div class="input-container">
+              <div class="input-section">
+                <label>PDT ID</label>
+                <input type="text" placeholder="PDT ID" />
+              </div>
+
+              <div class="input-section">
+                <label>Quantity</label>
+                <input type="number" />
+              </div>
+
+              <div class="input-section">
+                <label>Unit Price</label>
+                <input type="number" />
+              </div>
+            </div>
+          </section>
+
+          <br />
+
+          <div class="final">
+            <button class="pen" type="button"><b>Cancel</b></button>
+            <button class="tree" type="submit"><b>Submit</b></button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
